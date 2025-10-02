@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartOrange</title>
+    <link rel="stylesheet" href="libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+
+        <header class="header">
+            <div class="container">
+                <a href="#" class="logo">
+                    <img src="images/logo.svg" alt="alt">
+                </a>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="swiper swiper-hero">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="hero__item">
+                            <h2 class="hero__title">Test slider</h2>
+                            <div class="hero__image">
+                                <img src="images/slide1.jpg" alt="alt">
+                            </div> 
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="hero__item">
+                            <h2 class="hero__title">Owoooooo</h2>
+                            <div class="hero__image">
+                                <img src="images/slide2.jpg" alt="alt">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="swiper-buttons">
+                    <div class="btn-swipe swiper-button-prev"><img src="images/prev.svg" alt="alt"></div>
+                    <div class="btn-swipe swiper-button-next"><img src="images/next.svg" alt="alt"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog">
+            <div class="container">
+                <h2 class="catalog__title">Збудовані обʼєкти</h2>
+                <ul class="filter">
+                    <li><div class="filter__item active" data-filter="all">Усі</div></li> 
+                    <li><div class="filter__item" data-filter="Бізнес">Бізнес</div></li> 
+                    <li><div class="filter__item" data-filter="Comfort">Comfort</div></li> 
+                    <li><div class="filter__item" data-filter="Premium">Premium</div></li> 
+                </ul>
+                <div class="catalog__list" id="catalogList">
+                    <div class="loading">Завантаження даних...</div>
+                </div>
+                <div class="catalog__more">
+                    <div class="catalog__link">Завантажити ще <img src="images/arrow_down.svg" alt="alt"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts">
+            <div class="container">
+                <div class="contacts__wrapper">
+                    <div class="contacts__main">
+                        <div class="contacts__top">
+                            <div class="contacts__dots"></div>
+                            <div class="contacts__line"></div>
+                            <div class="contacts__descr">Smarto</div>
+                        </div>
+                        <h2 class="contacts__title">Контакти</h2>
+                        <div class="contacts__grid">
+                            <div class="contacts__item">
+                                <div class="contacts__subtitle">Головний офіс:</div>
+                                <p><a href="mailto:SmartorangeTest@gmail.com">SmartorangeTest@gmail.com</a></p>
+                                <a href="#" class="contacts__btn">Відкрити на Google maps</a>
+                            </div>
+                            <div class="contacts__item">
+                                <div class="contacts__subtitle">Наші соцмережі:</div>
+                                <ul class="socials-list">
+                                    <li><a href="#"><img src="images/ic_inst.svg" alt="alt"></a></li>
+                                    <li><a href="#"><img src="images/ic_you.svg" alt="alt"></a></li>
+                                    <li><a href="#"><img src="images/ic_fb.svg" alt="alt"></a></li>
+                                    <li><a href="#"><img src="images/ic_tik.svg" alt="alt"></a></li>
+                                </ul>
+                            </div>
+                            <div class="contacts__item">
+                                <div class="contacts__subtitle">Телефони відділів:</div>
+                                <div class="contacts__phone">
+                                    <a href="tel:0444444444">(044) 444-44-44</a>
+                                    <span>( Юридичний відділ )</span>
+                                </div>
+                                <div class="contacts__phone">
+                                    <a href="tel:0555555555">(055) 555-55-55</a>
+                                    <span>( Бухгалтерія )</span>
+                                </div>
+                            </div>
+                            <div class="contacts__item">
+                                <div class="contacts__subtitle">Головний офіс:</div>
+                                <p><a href="mailto:office@smarto.ua">office@smarto.ua</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts__images">
+                        <div class="contacts__heading contacts__heading_top">Якість</div>
+                        <div class="contacts__heading contacts__heading_bottom">понад усе</div>
+                        <img src="images/contacts.png" alt="alt">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+    
+    <script src="libs/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.min.js"></script>
+</body> 
+</html>
