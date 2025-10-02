@@ -1,0 +1,54 @@
+.hero { 
+    .swiper-hero {
+        position: relative;
+        &::after {
+            position: absolute;
+            display: block;
+            content: " ";
+            bottom: 12px;
+            left: 60px;
+            right: 60px;
+            z-index: 2;
+            height: 27px;
+            background-image: url(../images/hero_line.svg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+        }
+    }
+    &__item {
+        height: 468px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        z-index: 1;
+        @media (max-width: 1200px)  {
+            height: 320px;
+        }
+    }
+    &__title {
+        font-size: 96px;
+        line-height: 90%;
+        letter-spacing: -0.04em;
+        text-align: center;
+        color: #eff3f5;
+         @media (max-width: 1200px) {
+            font-size: 50px;
+         }
+    }
+    &__image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

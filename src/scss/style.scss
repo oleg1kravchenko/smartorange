@@ -1,0 +1,134 @@
+@use 'variables' as *;
+@use 'header';
+@use 'hero';
+@use 'catalog';
+@use 'contacts';
+
+
+
+@-ms-viewport {
+  width: device-width;
+}
+
+html {
+  box-sizing: border-box;
+  -ms-overflow-style: scrollbar;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+button {
+    cursor: pointer;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+}
+input {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+button,
+textarea,
+input.text,
+input[type="text"],
+input[type="button"],
+input[type="submit"] {
+    -webkit-appearance: none;
+}
+*:link,
+*:visited,
+*:hover,
+*:focus,
+*:active {
+    outline: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3, h4, h5, h6 {
+    padding: 0;
+    margin: 0;
+    font-weight: normal;
+}
+p {
+    margin: 0;
+}
+a {
+    text-decoration: none;
+}
+a, button, input, img {
+    transition: all 0.3s;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 140%;
+    margin: 0;
+    padding: 0;
+    color: $primary-color;
+    background: #eff3f5;
+}
+
+.wrapper {
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1920px;
+    padding: 0 60px;
+    margin: 0 auto;
+     @media (max-width: 1700px) {
+        padding: 0 30px;
+     }
+     @media (max-width: 1200px) {
+        padding: 0 15px;
+     }
+}
+
+.swiper-navigation-icon {
+    display: none;
+}
+.swiper-buttons {
+    img {
+        width: 30px;
+    }
+    .swiper-button-prev {
+        left: 20px;
+        @media (max-width: 1200px)  {
+            left: 10px;
+        }
+    }
+    .swiper-button-next {
+        right: 20px;
+        @media (max-width: 1200px)  {
+            right: 10px;
+        }
+    }
+}
+.socials-list {
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    a {
+        width: 46px;
+        height: 46px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #0a0f13;
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}
